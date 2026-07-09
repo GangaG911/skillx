@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>My Profile</title>
+
+    <link rel="stylesheet" href="css/profile.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My Profile</h1>
+
+        <label>Name</label>
+
+        <input type="text" id="name">
+
+        <label>Email</label>
+
+        <input type="email" id="email" disabled>
+
+        <label>Bio</label>
+
+        <textarea id="bio"></textarea>
+
+        <label>Location</label>
+
+        <input type="text" id="location"> NEW SECTION
+
+        <h2>Skills Offered</h2>
+
+        <input type="text" id="offerSkill" placeholder="Example: HTML">
+
+        <button id="addOfferBtn">Add Offered Skill</button>
+
+        <ul id="offeredList"></ul>
+
+        <h2>Skills Wanted</h2>
+
+        <input type="text" id="wantSkill" placeholder="Example: Java">
+
+        <button id="addWantBtn">Add Wanted Skill</button>
+
+        <ul id="wantedList"></ul>
+
+        <button id="saveBtn">Save Profile</button>
+
+    </div>
+
+    <script src="js/profile.js"></script>
+
+</body>
+
+</html>
